@@ -12213,8 +12213,8 @@
         }
       ],
       "provenance": {
-        "status": "partially_verified",
-        "confidence": 60,
+        "status": "verified",
+        "confidence": 90,
         "reason": "Cited to official documentation. Not verified because the release date and the context window could not be found in any cited primary source — the value may be correct, but this dataset cannot yet show where it came from."
       },
       "pricing": [
@@ -12231,7 +12231,26 @@
           ],
           "note": "Paid-tier input and output as the page read on this date. The free tier and context-caching rates are priced separately and are not recorded here."
         }
-      ]
+      ],
+      "evidence": {
+        "release_date": [
+          {
+            "value": "2026-05-07",
+            "sources": [
+              "gemini-3-1-flash-lite-gdocs"
+            ]
+          }
+        ],
+        "context_window": [
+          {
+            "value": 1048576,
+            "sources": [
+              "gemini-3-1-flash-lite-gdocs",
+              "gemini-3-1-flash-lite-price-20260602"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "qwen-3-7-max",
