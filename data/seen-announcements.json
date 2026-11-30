@@ -113,6 +113,9 @@
     "feed|https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "feed|https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "feed|https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "feed|https://www.together.ai/blog/distilling-kimi-into-qwen"
+    "feed|https://www.together.ai/blog/distilling-kimi-into-qwen",
+    "sweep|Tencent|2026-11-30|from tencent. all news media resources events news back careers 简 en 繁 close all news all corporate stories events filte",
+    "feed|https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+    "feed|https://mistral.ai/news/mistral-multimodal-embed/"
   ]
 }
