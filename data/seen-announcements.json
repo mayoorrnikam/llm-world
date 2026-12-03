@@ -119,6 +119,15 @@
     "feed|https://mistral.ai/news/mistral-multimodal-embed/",
     "sweep|Anthropic|2026-12-01|we’ve launched claude managed agents in beta on amazon bedrock. aws operates it and bills your usage, and aws iam contro",
     "sweep|Google|2026-12-01|{% id=12-01-2026 %} * **gemini 2.5 pro deprecation and automatic routing**: [`gemini-2.5-pro`](/docs/models/gemini-2.5-p",
-    "feed|https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    "feed|https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+    "sweep|Google|2026-12-02|{% id=12-02-2026 %} * **gemini 4 live (`gemini-4-live`)**: released [gemini 4 live](/docs/models/gemini-4-live) (`gemini",
+    "sweep|Google|2026-12-01|{% id=12-01-2026 %} * **gemini 4 argon deprecation**: [`gemini-4-argon`](/docs/models/gemini-4-argon) is [deprecated](/d",
+    "sweep|Google|2026-12-03|**, api requests to `gemini-omni-1.1-flash` will automatically route to `gemini-omni-1.2-flash` at [gemini omni 1.2 flas",
+    "sweep|OpenAI|2026-12-03|dec 3 feature released health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service",
+    "sweep|Tencent|2026-12-03|ia resources events news back careers 简 en 繁 close all news all corporate stories events filter search corporate sustain",
+    "sweep|Tencent|2026-11-30|corporate innovation tencent launches hy3d 3.6 to advance professional 3d asset generation",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461"
   ]
 }
