@@ -128,6 +128,10 @@
     "sweep|Tencent|2026-11-30|corporate innovation tencent launches hy3d 3.6 to advance professional 3d asset generation",
     "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461"
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+    "sweep|Anthropic|2026-12-03|we’ve launched the terraform provider in beta, so you can manage claude platform resources as code. it manages organizat",
+    "sweep|OpenAI|2026-12-03|dec 3 feature released health alerts which allows platform users to get notified when certain metrics violate thresholds",
+    "feed|https://huggingface.co/blog/qwen4",
+    "feed|https://mistral.ai/news/mistral-crash-dynamics/"
   ]
 }
