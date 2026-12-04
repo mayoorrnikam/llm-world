@@ -21827,6 +21827,54 @@
         "confidence": 60,
         "reason": "Newly added. Sources are not archived and no value has been traced to one yet — run `npm run enrich`."
       }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "model": "Qwen4 35B A3B",
+      "company": "Qwen",
+      "family": "Qwen4 35B A3B",
+      "classification": {
+        "primary_type": "language",
+        "subtype": "llm"
+      },
+      "modalities": null,
+      "capabilities": [],
+      "tags": [],
+      "note": "DRAFT — date is the Hugging Face repo creation date, not the announcement. Replace before recording.",
+      "events": [
+        {
+          "type": "announcement",
+          "date": "2026-12-03",
+          "sources": [
+            "qwen4-35b-a3b-s1"
+          ]
+        }
+      ],
+      "specifications": {
+        "language": {
+          "context_window": null,
+          "parameter_count": null
+        }
+      },
+      "access": {
+        "open_weights": true,
+        "license": "apache-2.0"
+      },
+      "sources": [
+        {
+          "id": "qwen4-35b-a3b-s1",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "type": "official_model_card",
+          "authority": "primary",
+          "archived_url": null,
+          "retrieved": null
+        }
+      ],
+      "provenance": {
+        "status": "partially_verified",
+        "confidence": 60,
+        "reason": "Newly added. Sources are not archived and no value has been traced to one yet — run `npm run enrich`."
+      }
     }
   ],
   "redirects": [
