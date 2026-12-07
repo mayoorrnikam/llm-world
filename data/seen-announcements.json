@@ -132,6 +132,8 @@
     "sweep|Anthropic|2026-12-03|we’ve launched the terraform provider in beta, so you can manage claude platform resources as code. it manages organizat",
     "sweep|OpenAI|2026-12-03|dec 3 feature released health alerts which allows platform users to get notified when certain metrics violate thresholds",
     "feed|https://huggingface.co/blog/qwen4",
-    "feed|https://mistral.ai/news/mistral-crash-dynamics/"
+    "feed|https://mistral.ai/news/mistral-crash-dynamics/",
+    "sweep|OpenAI|2026-12-06|dec 6 update released openai java sdk 5.0 with improved extensibility, updated runtime dependencies, a standalone respon",
+    "feed|https://allenai.org/blog/weather-downscaling"
   ]
 }
