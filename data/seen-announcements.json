@@ -134,6 +134,10 @@
     "feed|https://huggingface.co/blog/qwen4",
     "feed|https://mistral.ai/news/mistral-crash-dynamics/",
     "sweep|OpenAI|2026-12-06|dec 6 update released openai java sdk 5.0 with improved extensibility, updated runtime dependencies, a standalone respon",
-    "feed|https://allenai.org/blog/weather-downscaling"
+    "feed|https://allenai.org/blog/weather-downscaling",
+    "sweep|Anthropic|2026-12-08|centralized management is out of beta. once your parent organization is enrolled and includes a claude enterprise organi",
+    "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **gemini nano banana 3 (`gemini-nano-banana-3`) generally available (ga)**: released [gemini nano ",
+    "sweep|Meta|2026-12-08|jects resources & tools publications github ai developers ai research ai research overview projects resources & tools pu",
+    "feed|https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
   ]
 }
