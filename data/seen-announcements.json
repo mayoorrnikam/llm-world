@@ -138,6 +138,8 @@
     "sweep|Anthropic|2026-12-08|centralized management is out of beta. once your parent organization is enrolled and includes a claude enterprise organi",
     "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **gemini nano banana 3 (`gemini-nano-banana-3`) generally available (ga)**: released [gemini nano ",
     "sweep|Meta|2026-12-08|jects resources & tools publications github ai developers ai research ai research overview projects resources & tools pu",
-    "feed|https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    "feed|https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "sweep|Anthropic|2026-12-09|we’ve added permission policies to custom tools in claude managed agents. use auto to have the server check each call or",
+    "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **managed agents dashboard in google ai studio**: launched the [managed agents dashboard](https://"
   ]
 }
