@@ -140,6 +140,8 @@
     "sweep|Meta|2026-12-08|jects resources & tools publications github ai developers ai research ai research overview projects resources & tools pu",
     "feed|https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
     "sweep|Anthropic|2026-12-09|we’ve added permission policies to custom tools in claude managed agents. use auto to have the server check each call or",
-    "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **managed agents dashboard in google ai studio**: launched the [managed agents dashboard](https://"
+    "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **managed agents dashboard in google ai studio**: launched the [managed agents dashboard](https://",
+    "sweep|Google|2026-12-10|{% id=12-10-2026 %} * **gemini transcribe 1 (`gemini-transcribe-1`)**: released [gemini transcribe 1](/docs/models/gemin",
+    "sweep|Google|2026-12-10|**, api requests to `gemini-omni-1.1-flash` route to `gemini-omni-1.2-flash` at [gemini omni 1.2 flash rates](/docs/pric"
   ]
 }
