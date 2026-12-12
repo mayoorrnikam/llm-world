@@ -142,6 +142,12 @@
     "sweep|Anthropic|2026-12-09|we’ve added permission policies to custom tools in claude managed agents. use auto to have the server check each call or",
     "sweep|Google|2026-12-08|{% id=12-08-2026 %} * **managed agents dashboard in google ai studio**: launched the [managed agents dashboard](https://",
     "sweep|Google|2026-12-10|{% id=12-10-2026 %} * **gemini transcribe 1 (`gemini-transcribe-1`)**: released [gemini transcribe 1](/docs/models/gemin",
-    "sweep|Google|2026-12-10|**, api requests to `gemini-omni-1.1-flash` route to `gemini-omni-1.2-flash` at [gemini omni 1.2 flash rates](/docs/pric"
+    "sweep|Google|2026-12-10|**, api requests to `gemini-omni-1.1-flash` route to `gemini-omni-1.2-flash` at [gemini omni 1.2 flash rates](/docs/pric",
+    "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra v1/responses v1/chat/completions gpt-6.3 astra is available in the responses api and chat c",
+    "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra v1/responses use the video understanding tool ( video_read ) in the responses api to let gp",
+    "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra v1/responses persistent reasoning is now in beta in the responses api. give gpt-6.3 astra a",
+    "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra-healthcare gpt-6.1-terra-healthcare gpt-6-luna-healthcare v1/responses eligible customers c",
+    "feed|https://openai.com/index/introducing-gpt-6-3-astra",
+    "feed|https://openai.com/business/customer-stories/mozilla-firefox-security"
   ]
 }
