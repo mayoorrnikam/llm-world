@@ -148,6 +148,8 @@
     "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra v1/responses persistent reasoning is now in beta in the responses api. give gpt-6.3 astra a",
     "sweep|OpenAI|2026-12-11|dec 11 feature gpt-6.3-astra-healthcare gpt-6.1-terra-healthcare gpt-6-luna-healthcare v1/responses eligible customers c",
     "feed|https://openai.com/index/introducing-gpt-6-3-astra",
-    "feed|https://openai.com/business/customer-stories/mozilla-firefox-security"
+    "feed|https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "sweep|Anthropic|2026-12-14|the plugins api is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. a request without the heade",
+    "feed|https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
   ]
 }
