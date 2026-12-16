@@ -158,6 +158,8 @@
     "feed|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
     "feed|https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
     "feed|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft/ba-p/4582107"
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft/ba-p/4582107",
+    "sweep|Anthropic|2026-12-16|opentelemetry export is out of beta, and the telemetry destinations api no longer requires the telemetry-destinations-20",
+    "sweep|Google|2026-12-15|{#12-15-2026} * **gemini 4 argon deprecation**: `gemini-4-argon` is [deprecated](/docs/deprecations#gemini-4-models) and"
   ]
 }
