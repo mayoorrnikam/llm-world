@@ -150,6 +150,14 @@
     "feed|https://openai.com/index/introducing-gpt-6-3-astra",
     "feed|https://openai.com/business/customer-stories/mozilla-firefox-security",
     "sweep|Anthropic|2026-12-14|the plugins api is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. a request without the heade",
-    "feed|https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    "feed|https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "sweep|Anthropic|2026-12-15|the claude api has started to reject more calls from claude managed agents cloud sandboxes with limited network access, ",
+    "sweep|Google|2026-12-15|{#12-15-2026} * **gemini decision 2 (`gemini-decision-2`)**: released [gemini decision 2](/docs/models/gemini-decision-2",
+    "feed|https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft/ba-p/4582107"
   ]
 }
