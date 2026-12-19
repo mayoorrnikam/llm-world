@@ -171,6 +171,12 @@
     "feed|https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "feed|https://huggingface.co/blog/qwen4-harness-adapters",
     "feed|https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-    "feed|https://mistral.ai/news/mistral-5/"
+    "feed|https://mistral.ai/news/mistral-5/",
+    "sweep|Anthropic|2026-12-18|we’ve launched images from mcp tools in beta for the mcp connector. with the mcp-client-2026-11-21 beta header, claude r",
+    "sweep|OpenAI|2026-12-18|dec 18 feature gpt-live-1.2 v1/live/sessions gpt-live-1.2 accepts live video input during a voice conversation. set sess",
+    "sweep|Meta|2026-12-18|muse wonder: a frontier model for personal & professional ai agents muse wonder is metas frontier ai model that keeps tr",
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft/ba-p/4582214",
+    "feed|https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "feed|https://openai.com/index/introducing-gpt-live-1-2"
   ]
 }
