@@ -21971,6 +21971,54 @@
         "confidence": 60,
         "reason": "Newly added. Sources are not archived and no value has been traced to one yet — run `npm run enrich`."
       }
+    },
+    {
+      "id": "mistral-5-nano",
+      "model": "Mistral 5 Nano",
+      "company": "Mistral AI",
+      "family": "Mistral 5 Nano",
+      "classification": {
+        "primary_type": "language",
+        "subtype": "llm"
+      },
+      "modalities": null,
+      "capabilities": [],
+      "tags": [],
+      "note": "DRAFT — date is the Hugging Face repo creation date, not the announcement. Replace before recording. Announcements for this lab have been found at: mistral.ai.",
+      "events": [
+        {
+          "type": "announcement",
+          "date": "2026-12-16",
+          "sources": [
+            "mistral-5-nano-s1"
+          ]
+        }
+      ],
+      "specifications": {
+        "language": {
+          "context_window": null,
+          "parameter_count": null
+        }
+      },
+      "access": {
+        "open_weights": true,
+        "license": "other"
+      },
+      "sources": [
+        {
+          "id": "mistral-5-nano-s1",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "type": "official_model_card",
+          "authority": "primary",
+          "archived_url": null,
+          "retrieved": null
+        }
+      ],
+      "provenance": {
+        "status": "partially_verified",
+        "confidence": 60,
+        "reason": "Newly added. Sources are not archived and no value has been traced to one yet — run `npm run enrich`."
+      }
     }
   ],
   "redirects": [

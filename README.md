@@ -18,12 +18,12 @@ ignores that is describing 2023.
 
 | | |
 |---|---|
-| **Releases tracked** | **285** across 29 labs and 94 families, 2022–2026 |
+| **Releases tracked** | **286** across 29 labs and 95 families, 2022–2026 |
 | **Verified** | 183 (64%) — every value they assert traced to a primary source |
 | **Facts traced to a source** | 213 records carry claim-level evidence |
 | **Fully archived** | 256 records where every source has a snapshot |
-| **Open weights** | 121 (42%) |
-| **Beyond language** | 87 (31%) — 33 audio · 24 image generation · 12 video generation · 9 decision · 8 vision · 1 3d |
+| **Open weights** | 122 (43%) |
+| **Beyond language** | 87 (30%) — 33 audio · 24 image generation · 12 video generation · 9 decision · 8 vision · 1 3d |
 | **Milestones** | 55 dated events that were not model releases |
 | **Most recent** | Mistral 5 Flash — Mistral AI, 2026-12-16 |
 | **Dataset updated** | 2026-10-10 |
