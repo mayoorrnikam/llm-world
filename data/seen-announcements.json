@@ -183,6 +183,9 @@
     "sweep|OpenAI|2026-12-21|dec 21 feature gpt-6.2-cyber v1/responses organizations approved for gpt-6.2 cyber can use the responses api to investig",
     "sweep|Moonshot|2026-12-21|​ 🎉 k3.2 flash is now available in kimi code, our first flash model designed to strike a better balance across speed, c",
     "feed|https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "feed|https://openai.com/index/introducing-gpt-6-2-cyber"
+    "feed|https://openai.com/index/introducing-gpt-6-2-cyber",
+    "sweep|Moonshot|2026-12-23|​ read non-interactive prompts from stdin or a file ​ kimi -p adds --stdin and --file flags to read a prompt from piped ",
+    "feed|https://openai.com/index/chatgpt-financial-services-updates",
+    "feed|https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft/ba-p/4583401"
   ]
 }
