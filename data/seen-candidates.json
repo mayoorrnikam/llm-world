@@ -1,6 +1,7 @@
 {
   "note": "Docs identifiers already surfaced by scripts/scan-labs.mjs. Presence here means \"reported once\", never \"tracked\" — the dataset is the record of what is tracked.",
   "candidates": [
+    "60ofourbiggestannouncementsin2026",
     "active",
     "adaptive",
     "administration",
@@ -256,6 +257,7 @@
     "textembedding004",
     "texttotext",
     "thelatestainewsweannouncedinaugust2026",
+    "thelatestainewsweannouncedindecember2026",
     "thelatestainewsweannouncedinjuly2026",
     "thelatestainewsweannouncedinnovember2026",
     "thelatestainewsweannouncedinoctober2026",
